@@ -1,0 +1,13 @@
+{
+  "name": "music-hub-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "网易云 / QQ 音乐二合一解析站（Vercel Serverless）",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "undici": "^6.19.8"
+  }
+}
